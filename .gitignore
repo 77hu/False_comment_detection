@@ -1,30 +1,9 @@
-# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
 .venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Environment
 .env
 *.key
-*.pem
-
-# Database dumps (may contain user data)
-*.sql
-
-# Large data files
-nltk_data.zip
-punkt_tab.zip
 *.zip
-
-# Jupyter
-.ipynb_checkpoints/
+*.sql
+.vscode/
+.idea/
